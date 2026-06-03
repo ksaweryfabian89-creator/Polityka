@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Polityka Prywatności - BlockZone.PL</title>
+
+<style>
+body{
+    margin:0;
+    background:linear-gradient(135deg,#050000,#220000,#050000);
+    color:white;
+    font-family:Arial,sans-serif;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.logo{
+    text-align:center;
+    font-size:60px;
+    font-weight:bold;
+    color:#ff2222;
+    text-shadow:0 0 25px red;
+    margin-bottom:30px;
+}
+
+.card{
+    background:#120000;
+    border:2px solid #ff2222;
+    border-radius:20px;
+    padding:30px;
+    margin-bottom:20px;
+    box-shadow:0 0 25px rgba(255,0,0,.35);
+}
+
+h1{
+    text-align:center;
+    color:#ff4444;
+}
+
+h2{
+    color:#ff4444;
+}
+
+p, li{
+    color:#dddddd;
+    line-height:1.8;
+}
+
+.footer{
+    text-align:center;
+    margin-top:40px;
+    color:#888;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="logo">
+BLOCKZONE.PL
+</div>
+
+<h1>Polityka Prywatności</h1>
+
+<div class="card">
+<h2>§1. Informacje ogólne</h2>
+<p>Niniejsza Polityka Prywatności określa zasady przetwarzania danych użytkowników serwera Minecraft BlockZone.PL oraz sklepu internetowego.</p>
+</div>
+
+<div class="card">
+<h2>§2. Jakie dane mogą być przetwarzane?</h2>
+<ul>
+<li>Nick Minecraft.</li>
+<li>UUID konta Minecraft.</li>
+<li>Adres IP.</li>
+<li>Historia zakupów.</li>
+<li>Dane niezbędne do realizacji płatności.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>§3. Cel przetwarzania danych</h2>
+<ul>
+<li>Realizacja zakupów.</li>
+<li>Nadawanie rang i usług.</li>
+<li>Obsługa zgłoszeń i reklamacji.</li>
+<li>Zapewnienie bezpieczeństwa serwera.</li>
+<li>Wykrywanie oszustw i nadużyć.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>§4. Udostępnianie danych</h2>
+<p>Dane nie są sprzedawane osobom trzecim. Mogą zostać przekazane operatorom płatności lub organom państwowym, jeśli wymagają tego przepisy prawa.</p>
+</div>
+
+<div class="card">
+<h2>§5. Bezpieczeństwo</h2>
+<p>Administracja dokłada wszelkich starań, aby dane użytkowników były odpowiednio zabezpieczone.</p>
+</div>
+
+<div class="card">
+<h2>§6. Pliki Cookies</h2>
+<p>Strona może wykorzystywać pliki cookies w celu poprawnego działania oraz prowadzenia podstawowych statystyk.</p>
+</div>
+
+<div class="card">
+<h2>§7. Zmiany polityki prywatności</h2>
+<p>Administrator zastrzega sobie prawo do zmiany niniejszej Polityki Prywatności w dowolnym momencie.</p>
+</div>
+
+<div class="footer">
+© 2026 BlockZone.PL - Wszelkie prawa zastrzeżone.
+</div>
+
+</div>
+
+</body>
+</html>
